@@ -1,0 +1,14 @@
+Time=0   | Reset=1 | In=0 | Out=0 | Count= 0 | Appliance=0
+Time=10  | Reset=0 | In=0 | Out=0 | Count= 0 | Appliance=0
+Time=20  | Reset=0 | In=1 | Out=0 | Count= 1 | Appliance=1
+Time=30  | Reset=0 | In=0 | Out=0 | Count= 1 | Appliance=1
+Time=40  | Reset=0 | In=1 | Out=0 | Count= 2 | Appliance=1
+Time=50  | Reset=0 | In=0 | Out=0 | Count= 2 | Appliance=1
+Time=60  | Reset=0 | In=0 | Out=1 | Count= 1 | Appliance=1
+Time=70  | Reset=0 | In=0 | Out=0 | Count= 1 | Appliance=1
+Time=80  | Reset=0 | In=1 | Out=0 | Count= 2 | Appliance=1
+Time=90  | Reset=0 | In=0 | Out=0 | Count= 2 | Appliance=1
+Time=100 | Reset=0 | In=0 | Out=1 | Count= 1 | Appliance=1
+Time=110 | Reset=0 | In=0 | Out=0 | Count= 1 | Appliance=1
+Time=120 | Reset=0 | In=0 | Out=1 | Count= 0 | Appliance=0
+Time=130 | Reset=0 | In=0 | Out=0 | Count= 0 | Appliance=0
